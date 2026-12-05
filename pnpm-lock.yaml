@@ -54,8 +54,8 @@ importers:
         specifier: 5.6.0
         version: 5.6.0(@vue/compiler-sfc@3.5.46)(pinia@4.1.0(@vue/devtools-api@8.2.1)(vue@3.5.46))(rolldown@1.3.4)(vite@8.4.0(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.46)
       vuetify:
-        specifier: 4.3.5
-        version: 4.3.5(@vue/devtools-api@8.2.1)(vite-plugin-vuetify@2.1.3)(vue@3.5.46)
+        specifier: 4.3.6
+        version: 4.3.6(@vue/devtools-api@8.2.1)(vite-plugin-vuetify@2.1.3)(vue@3.5.46)
     devDependencies:
       '@commitlint/cli':
         specifier: 21.3.0
@@ -137,7 +137,7 @@ importers:
         version: 8.4.0(jiti@2.7.0)(yaml@2.9.1)
       vite-plugin-vuetify:
         specifier: 2.1.3
-        version: 2.1.3(supports-color@7.2.0)(vite@8.4.0(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.46)(vuetify@4.3.5)
+        version: 2.1.3(supports-color@7.2.0)(vite@8.4.0(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.46)(vuetify@4.3.6)
       vitest:
         specifier: 4.1.12
         version: 4.1.12(@vitest/browser-playwright@4.1.12)(@vitest/coverage-v8@4.1.12)(jsdom@31.0.1)(vite@8.4.0(jiti@2.7.0)(yaml@2.9.1))
@@ -2885,10 +2885,10 @@ packages:
       typescript:
         optional: true
 
-  vuetify@4.3.5:
-    resolution: {integrity: sha512-X8TnMiylCsr3+qMpwMMCEnKCV88RDLjnqUR7RTGPsc2hVTan9o2XcZApcN+SHf0WdgfHD7iw8Cxwq84Tp1aVkw==}
+  vuetify@4.3.6:
+    resolution: {integrity: sha512-iZiRV0dFwoN2BI5nfWMVULkMoGQkY20YOqDA0GbsP1c1nflqhgmHKbvicu3dOXx+iVp3+u29Mkc6GHm/eLCZVA==}
     peerDependencies:
-      typescript: '>=4.7'
+      typescript: '>=5.4'
       vite-plugin-vuetify: '>=2.1.0'
       vue: ^3.5.0 || ^3.6.0-0
       webpack-plugin-vuetify: '>=3.1.0'
@@ -3947,11 +3947,11 @@ snapshots:
     optionalDependencies:
       '@vue/server-renderer': 3.5.46
 
-  '@vuetify/loader-shared@2.1.2(vue@3.5.46)(vuetify@4.3.5)':
+  '@vuetify/loader-shared@2.1.2(vue@3.5.46)(vuetify@4.3.6)':
     dependencies:
       upath: 2.0.1
       vue: 3.5.46
-      vuetify: 4.3.5(@vue/devtools-api@8.2.1)(vite-plugin-vuetify@2.1.3)(vue@3.5.46)
+      vuetify: 4.3.6(@vue/devtools-api@8.2.1)(vite-plugin-vuetify@2.1.3)(vue@3.5.46)
 
   '@vuetify/v0@1.4.0(@vue/devtools-api@8.2.1)(vue@3.5.46)':
     dependencies:
@@ -5465,14 +5465,14 @@ snapshots:
       '@egjs/hammerjs': 2.0.17
       component-emitter: 2.0.0
 
-  vite-plugin-vuetify@2.1.3(supports-color@7.2.0)(vite@8.4.0(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.46)(vuetify@4.3.5):
+  vite-plugin-vuetify@2.1.3(supports-color@7.2.0)(vite@8.4.0(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.46)(vuetify@4.3.6):
     dependencies:
-      '@vuetify/loader-shared': 2.1.2(vue@3.5.46)(vuetify@4.3.5)
+      '@vuetify/loader-shared': 2.1.2(vue@3.5.46)(vuetify@4.3.6)
       debug: 4.4.3(supports-color@7.2.0)
       upath: 2.0.1
       vite: 8.4.0(jiti@2.7.0)(yaml@2.9.1)
       vue: 3.5.46
-      vuetify: 4.3.5(@vue/devtools-api@8.2.1)(vite-plugin-vuetify@2.1.3)(vue@3.5.46)
+      vuetify: 4.3.6(@vue/devtools-api@8.2.1)(vite-plugin-vuetify@2.1.3)(vue@3.5.46)
     transitivePeerDependencies:
       - supports-color
 
@@ -5562,12 +5562,12 @@ snapshots:
       '@vue/server-renderer': 3.5.46
       '@vue/shared': 3.5.46
 
-  vuetify@4.3.5(@vue/devtools-api@8.2.1)(vite-plugin-vuetify@2.1.3)(vue@3.5.46):
+  vuetify@4.3.6(@vue/devtools-api@8.2.1)(vite-plugin-vuetify@2.1.3)(vue@3.5.46):
     dependencies:
       '@vuetify/v0': 1.4.0(@vue/devtools-api@8.2.1)(vue@3.5.46)
       vue: 3.5.46
     optionalDependencies:
-      vite-plugin-vuetify: 2.1.3(supports-color@7.2.0)(vite@8.4.0(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.46)(vuetify@4.3.5)
+      vite-plugin-vuetify: 2.1.3(supports-color@7.2.0)(vite@8.4.0(jiti@2.7.0)(yaml@2.9.1))(vue@3.5.46)(vuetify@4.3.6)
     transitivePeerDependencies:
       - '@adobe/leonardo-contrast-colors'
       - '@ant-design/colors'
