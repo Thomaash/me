@@ -46,7 +46,7 @@
     "vis-network": "10.1.7",
     "vis-util": "6.0.3",
     "vue": "3.5.47",
-    "vue-router": "5.6.1",
+    "vue-router": "5.7.0",
     "vuetify": "4.4.0"
   },
   "devDependencies": {
