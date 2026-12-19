@@ -7,13 +7,13 @@ version: 2.1
 executors:
   node:
     docker:
-      - image: node:26.13.1@sha256:e18c3ccdf7d71619990b0e85639f506e2028a95410999cab24cc373cbd10e0ac
+      - image: node:26.15.1@sha256:649bf8f021a612ea9e7f65ca019962367d0da8a51eda87f42ea53ccd2f280a5f
     working_directory: ~/repo
     resource_class: small
 
   node-browsers:
     docker:
-      - image: mcr.microsoft.com/playwright:v1.65.0-noble@sha256:9beb546099e11f52d62e505537914870e01a67e0e6b00ae41da4775324e73dbe
+      - image: mcr.microsoft.com/playwright:v1.66.0-noble@sha256:34fd38488e4367bb217f88795119f8f07eb2822ee8684d7f24d3430945319bbe
     working_directory: ~/repo
     resource_class: medium
 
