@@ -18,7 +18,7 @@ jobs:
           node-version-file: package.json
           cache: pnpm
 
-      - run: pnpm install --frozen-lock
+      - run: pnpm install --frozen-lockfile
       - run: pnpm run lint:fix || true
       - run: pnpm run style:fix || true
 
