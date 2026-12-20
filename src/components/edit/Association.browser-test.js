@@ -9,7 +9,7 @@ function mountAssociation(modelValue = { hostname: "assoc1" }) {
   });
 }
 
-describe.concurrent("Association (edit)", () => {
+describe("Association (edit)", () => {
   it("mounts successfully in Vuetify context", ({ expect }) => {
     const wrapper = mountAssociation();
 

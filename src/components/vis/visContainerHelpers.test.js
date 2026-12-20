@@ -7,7 +7,7 @@ import {
   getNextHostname,
 } from "@/components/vis/visContainerHelpers.js";
 
-describe.concurrent("visContainerHelpers", () => {
+describe("visContainerHelpers", () => {
   describe("orderNodes", () => {
     it("swaps from/to when source priority is higher than destination", ({
       expect,

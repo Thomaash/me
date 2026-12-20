@@ -133,7 +133,7 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
-describe.concurrent("ExportSection", () => {
+describe("ExportSection", () => {
   it("mounts successfully in Vuetify context with Pinia store", ({
     expect,
   }) => {

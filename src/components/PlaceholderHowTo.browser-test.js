@@ -2,7 +2,7 @@ import { describe, it } from "vitest";
 import { mountWithVuetify } from "../test-utils/browser-setup.js";
 import PlaceholderHowTo from "@/components/PlaceholderHowTo.vue";
 
-describe.concurrent("PlaceholderHowTo", () => {
+describe("PlaceholderHowTo", () => {
   it("mounts in Vuetify context and renders section with headline Placeholders", ({
     expect,
   }) => {

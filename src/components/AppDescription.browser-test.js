@@ -2,7 +2,7 @@ import { describe, it } from "vitest";
 import { mountWithVuetify } from "../test-utils/browser-setup.js";
 import AppDescription from "@/components/AppDescription.vue";
 
-describe.concurrent("AppDescription", () => {
+describe("AppDescription", () => {
   it("mounts successfully in Vuetify context", ({ expect }) => {
     const wrapper = mountWithVuetify(AppDescription);
 

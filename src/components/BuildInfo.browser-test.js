@@ -32,7 +32,7 @@ function mountBuildInfo(isUpdateAvailable = false) {
   });
 }
 
-describe.concurrent("BuildInfo", () => {
+describe("BuildInfo", () => {
   it("mounts in Vuetify context and renders section with headline Build", ({
     expect,
   }) => {

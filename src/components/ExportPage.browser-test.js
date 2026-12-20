@@ -59,7 +59,7 @@ function mountExportPage({ loading = false } = {}) {
   });
 }
 
-describe.concurrent("ExportPage", () => {
+describe("ExportPage", () => {
   it("mounts successfully in Vuetify context with mock store", ({ expect }) => {
     const wrapper = mountExportPage();
 

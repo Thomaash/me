@@ -6,7 +6,7 @@ import {
   pyString,
 } from "@/importScript/pyTypes.js";
 
-describe.concurrent("importScript/pyTypes", () => {
+describe("importScript/pyTypes", () => {
   describe("pyBoolean", () => {
     it.for([
       ["True", true],

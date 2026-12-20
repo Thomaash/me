@@ -9,7 +9,7 @@ function mountPort(modelValue = { hostname: "eth0", ips: ["10.0.0.1/24"] }) {
   });
 }
 
-describe.concurrent("Port (edit)", () => {
+describe("Port (edit)", () => {
   it("mounts successfully in Vuetify context", ({ expect }) => {
     const wrapper = mountPort();
 

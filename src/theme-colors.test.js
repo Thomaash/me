@@ -87,7 +87,7 @@ const allColors = [
   ["themeColorShades", themeColorShades],
 ];
 
-describe.concurrent("theme-colors exports and immutability", () => {
+describe("theme-colors exports and immutability", () => {
   describe("standard color objects (with accents)", () => {
     it.for(standardColors)(
       "%s has base, lighten1-5, darken1-4, and accent1-4 keys with string values",

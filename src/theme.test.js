@@ -1,12 +1,16 @@
 import { describe, it, vi } from "vitest";
 
-const matchMediaMock = vi.fn().mockImplementation((query) => ({
-  matches: false,
-  media: query,
-  addEventListener: vi.fn(),
-  removeEventListener: vi.fn(),
-  dispatchEvent: vi.fn(),
-}));
+const mediaQueries = [];
+const matchMediaMock = vi.fn().mockImplementation((query) => {
+  mediaQueries.push(query);
+  return {
+    matches: false,
+    media: query,
+    addEventListener: vi.fn(),
+    removeEventListener: vi.fn(),
+    dispatchEvent: vi.fn(),
+  };
+});
 
 Object.defineProperty(window, "matchMedia", {
   writable: true,
@@ -43,7 +47,7 @@ const itemKeys = ["controller", "dummy", "edge", "host", "port", "switch"];
 
 describe("matchMedia integration", () => {
   it("queries the correct prefers-color-scheme media string", ({ expect }) => {
-    expect(matchMediaMock).toHaveBeenCalledWith("(prefers-color-scheme: dark)");
+    expect(mediaQueries).toContain("(prefers-color-scheme: dark)");
   });
 });
 

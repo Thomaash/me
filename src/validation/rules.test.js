@@ -31,7 +31,7 @@ function expectOptionalFieldPattern(validate) {
   });
 }
 
-describe.concurrent("between", () => {
+describe("between", () => {
   const validate = between(1, 10);
 
   expectOptionalFieldPattern(validate);

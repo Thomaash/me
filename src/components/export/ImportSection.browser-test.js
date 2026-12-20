@@ -48,7 +48,7 @@ function mountImportSection({
   return { wrapper: mount(ImportSection, options), topologyStore, appStore };
 }
 
-describe.concurrent("ImportSection", () => {
+describe("ImportSection", () => {
   it("mounts successfully in Vuetify context with Pinia store", ({
     expect,
   }) => {

@@ -32,7 +32,7 @@ function mountAboutPage(isUpdateAvailable = false) {
   });
 }
 
-describe.concurrent("AboutPage", () => {
+describe("AboutPage", () => {
   it("mounts successfully in Vuetify context with mock Pinia store", ({
     expect,
   }) => {

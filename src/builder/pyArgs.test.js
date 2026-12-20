@@ -1,7 +1,7 @@
 import { describe, it } from "vitest";
 import { pyArgs } from "@/builder/pyArgs.js";
 
-describe.concurrent("pyArgs", () => {
+describe("pyArgs", () => {
   describe("pyArgPre with 1 arg (value only)", () => {
     it("returns the raw value string", ({ expect }) => {
       const result = pyArgs([["some_value"]]);
