@@ -1,11 +1,11 @@
 import { describe, it } from "vitest";
-import { nextTick } from "vue";
+import { nextTick, reactive } from "vue";
 import { mountWithVuetify } from "../../test-utils/browser-setup.js";
 import Association from "@/components/edit/Association.vue";
 
 function mountAssociation(modelValue = { hostname: "assoc1" }) {
   return mountWithVuetify(Association, {
-    props: { modelValue },
+    props: { modelValue: reactive(modelValue) },
   });
 }
 

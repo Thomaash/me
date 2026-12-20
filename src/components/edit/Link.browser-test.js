@@ -1,12 +1,12 @@
 import { describe, it } from "vitest";
-import { nextTick } from "vue";
+import { nextTick, reactive } from "vue";
 import { mountWithVuetify } from "../../test-utils/browser-setup.js";
 import Link from "@/components/edit/Link.vue";
 import { between, integer, minValue, timeWithUnit } from "@/validation/rules";
 
 function mountLink(modelValue = { hostname: "link1" }) {
   return mountWithVuetify(Link, {
-    props: { modelValue },
+    props: { modelValue: reactive(modelValue) },
   });
 }
 

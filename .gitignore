@@ -1,7 +1,7 @@
 /.playwright-artifacts-1/
 /.pnpm-store/
 /.stryker-tmp/
-/.vitest-attachments/
+/.vitest/attachments/
 /dependency-graph.svg
 /dist/
 /pnpm-debug.log*
