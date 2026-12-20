@@ -55,7 +55,7 @@
     "@playwright/test": "1.66.0",
     "@stryker-mutator/core": "10.1.1",
     "@stryker-mutator/vitest-runner": "10.1.1",
-    "@tomina/deploy-echoes": "1.0.0",
+    "@vycital/deploy-echoes": "1.0.1",
     "@vitejs/plugin-vue": "6.1.1",
     "@vitest/browser": "5.1.2",
     "@vitest/browser-playwright": "5.1.2",
