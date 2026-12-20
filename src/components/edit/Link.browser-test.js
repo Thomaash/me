@@ -21,7 +21,7 @@ function fullLinkModel() {
   };
 }
 
-describe.concurrent("Link (edit)", () => {
+describe("Link (edit)", () => {
   it("mounts successfully in Vuetify context", ({ expect }) => {
     const wrapper = mountLink();
 

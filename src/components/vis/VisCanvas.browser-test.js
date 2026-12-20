@@ -98,7 +98,7 @@ function stubNetForTiling(vm, { canvasSize = 100, view } = {}) {
   return { eventHandlers, allHandlers };
 }
 
-describe.concurrent("VisCanvas", () => {
+describe("VisCanvas", () => {
   it("mounts in Vuetify context and renders container with class vis-container", ({
     expect,
   }) => {

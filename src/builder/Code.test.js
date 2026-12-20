@@ -1,7 +1,7 @@
 import { describe, it } from "vitest";
 import { Code } from "@/builder/Code.js";
 
-describe.concurrent("Code", () => {
+describe("Code", () => {
   describe("default render", () => {
     it("includes shebang, encoding line, and vim modeline", ({ expect }) => {
       const output = new Code().toString();

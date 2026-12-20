@@ -36,7 +36,7 @@ function mountSwitch(
   });
 }
 
-describe.concurrent("Switch (edit)", () => {
+describe("Switch (edit)", () => {
   it("mounts successfully in Vuetify context", ({ expect }) => {
     const wrapper = mountSwitch();
 

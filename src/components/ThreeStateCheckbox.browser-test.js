@@ -11,7 +11,7 @@ function mountCheckbox(props = {}) {
   });
 }
 
-describe.concurrent("ThreeStateCheckbox", () => {
+describe("ThreeStateCheckbox", () => {
   it("mounts in Vuetify context and renders a checkbox with provided label", ({
     expect,
   }) => {

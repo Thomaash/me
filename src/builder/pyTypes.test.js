@@ -1,7 +1,7 @@
 import { describe, it } from "vitest";
 import { pyTypes } from "@/builder/pyTypes.js";
 
-describe.concurrent("pyTypes", () => {
+describe("pyTypes", () => {
   describe("pyBoolean (via pyTypes.get(Boolean))", () => {
     const pyBoolean = pyTypes.get(Boolean);
 

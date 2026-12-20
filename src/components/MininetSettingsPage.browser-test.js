@@ -47,7 +47,7 @@ function mountMininetSettings(loading = false) {
   return { wrapper, topologyStore };
 }
 
-describe.concurrent("MininetSettingsPage", () => {
+describe("MininetSettingsPage", () => {
   it("mounts successfully in Vuetify context with mock Pinia store", ({
     expect,
   }) => {

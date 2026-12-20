@@ -2,7 +2,7 @@ import { describe, it } from "vitest";
 import { mountWithVuetify } from "../test-utils/browser-setup.js";
 import BindingsList from "@/components/BindingsList.vue";
 
-describe.concurrent("BindingsList", () => {
+describe("BindingsList", () => {
   it("mounts in Vuetify context and renders section with headline Bindings", ({
     expect,
   }) => {

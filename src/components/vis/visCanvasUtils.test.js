@@ -9,7 +9,7 @@ import {
 
 const processLabelFn = () => "processed-label";
 
-describe.concurrent("visCanvasUtils", () => {
+describe("visCanvasUtils", () => {
   describe("isEdge", () => {
     it("returns true for link and association, false for node types", ({
       expect,

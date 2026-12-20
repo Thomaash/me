@@ -1,7 +1,7 @@
 import { describe, it } from "vitest";
 import { generateTooltip } from "@/components/vis/generateTooltip.js";
 
-describe.concurrent("generateTooltip", () => {
+describe("generateTooltip", () => {
   describe("dispatch", () => {
     it("delegates to the correct generator based on item.type", ({
       expect,

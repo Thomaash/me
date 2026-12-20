@@ -82,7 +82,7 @@ function setFieldValue(wrapper, label, value) {
   field.vm.$emit("update:modelValue", value);
 }
 
-describe.concurrent("ImageConfig", () => {
+describe("ImageConfig", () => {
   it("mounts successfully in Vuetify context with mock store providing topology boundingBox getter", ({
     expect,
   }) => {

@@ -5,7 +5,7 @@ import {
   compareItems,
 } from "@/components/vis/locale.js";
 
-describe.concurrent("compare", () => {
+describe("compare", () => {
   it.for([
     {
       a: "apple",

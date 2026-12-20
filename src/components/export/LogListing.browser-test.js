@@ -36,7 +36,7 @@ const sampleLog = [
   { item: { id: "h2" }, severity: "info", msg: "Host h2 is configured" },
 ];
 
-describe.concurrent("LogListing", () => {
+describe("LogListing", () => {
   it("mounts successfully in Vuetify context with mock router", ({
     expect,
   }) => {

@@ -2,7 +2,7 @@ import { describe, it } from "vitest";
 import { mountWithVuetify } from "../test-utils/browser-setup.js";
 import LoadingSpinner from "@/components/LoadingSpinner.vue";
 
-describe.concurrent("LoadingSpinner", () => {
+describe("LoadingSpinner", () => {
   it("mounts successfully in Vuetify context", ({ expect }) => {
     const wrapper = mountWithVuetify(LoadingSpinner);
 

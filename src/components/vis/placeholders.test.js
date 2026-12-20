@@ -4,7 +4,7 @@ import {
   labelPlaceholderReplacers,
 } from "@/components/vis/placeholders.js";
 
-describe.concurrent("labelPlaceholderRE", () => {
+describe("labelPlaceholderRE", () => {
   it.for([
     { input: "{{HOSTNAMES}}", expected: ["{{HOSTNAMES}}"] },
     { input: "{{IPS}}", expected: ["{{IPS}}"] },

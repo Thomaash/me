@@ -13,7 +13,7 @@ import portImgLight from "@/assets/network/port.light.svg";
 import switchImgDark from "@/assets/network/switch.dark.svg";
 import switchImgLight from "@/assets/network/switch.light.svg";
 
-describe.concurrent("useVisCanvasOptions", () => {
+describe("useVisCanvasOptions", () => {
   describe("dark=true", () => {
     it("derives node and edge fonts from canvasDark.foreground", ({
       expect,

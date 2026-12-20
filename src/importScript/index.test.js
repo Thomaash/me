@@ -52,7 +52,7 @@ function cleanItem(item) {
   return clean;
 }
 
-describe.concurrent("importScript", () => {
+describe("importScript", () => {
   describe("return structure", () => {
     it("returns an object with log array and data object containing version, items, startScript, stopScript", ({
       expect,

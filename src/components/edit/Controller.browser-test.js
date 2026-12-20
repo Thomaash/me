@@ -11,7 +11,7 @@ function mountController(
   });
 }
 
-describe.concurrent("Controller (edit)", () => {
+describe("Controller (edit)", () => {
   it("mounts successfully in Vuetify context", ({ expect }) => {
     const wrapper = mountController();
 

@@ -9,7 +9,7 @@ function mountHost(modelValue = { hostname: "test" }) {
   });
 }
 
-describe.concurrent("Host (edit)", () => {
+describe("Host (edit)", () => {
   it("mounts successfully in Vuetify context", ({ expect }) => {
     const wrapper = mountHost();
 

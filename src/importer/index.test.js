@@ -3,7 +3,7 @@ import { importer } from "@/importer/index.js";
 
 const { stringToImport, importAccept } = importer;
 
-describe.concurrent("importer", () => {
+describe("importer", () => {
   describe("stringToImport", () => {
     it("parses valid JSON by extension and returns data with empty log and warnings", async ({
       expect,

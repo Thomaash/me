@@ -31,7 +31,7 @@ function buildFixtureItems() {
   ];
 }
 
-describe.concurrent("Items", () => {
+describe("Items", () => {
   describe("map categorization", () => {
     it("places all items into map.$all keyed by id", ({ expect }) => {
       const input = buildFixtureItems();

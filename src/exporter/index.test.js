@@ -1,7 +1,7 @@
 import { describe, it, vi } from "vitest";
 import { importData, exportData } from "@/exporter/index.js";
 
-describe.concurrent("exporter", () => {
+describe("exporter", () => {
   describe("importData", () => {
     it("converts version 0 external format to internal format, removing version and keying items by id", ({
       expect,

@@ -9,7 +9,7 @@ function mountDummy(modelValue = { hostname: "test" }) {
   });
 }
 
-describe.concurrent("Dummy (edit)", () => {
+describe("Dummy (edit)", () => {
   it("mounts successfully in Vuetify context", ({ expect }) => {
     const wrapper = mountDummy();
 
