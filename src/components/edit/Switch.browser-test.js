@@ -1,5 +1,5 @@
 import { describe, it } from "vitest";
-import { nextTick } from "vue";
+import { nextTick, reactive } from "vue";
 import { mountWithVuetify } from "../../test-utils/browser-setup.js";
 import Switch from "@/components/edit/Switch.vue";
 import ThreeStateCheckbox from "@/components/ThreeStateCheckbox.vue";
@@ -32,7 +32,7 @@ function mountSwitch(
   modelValue = { hostname: "test", switchType: "OVSSwitch" },
 ) {
   return mountWithVuetify(Switch, {
-    props: { modelValue },
+    props: { modelValue: reactive(modelValue) },
   });
 }
 

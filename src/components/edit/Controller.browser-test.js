@@ -1,5 +1,5 @@
 import { describe, it } from "vitest";
-import { nextTick } from "vue";
+import { nextTick, reactive } from "vue";
 import { mountWithVuetify } from "../../test-utils/browser-setup.js";
 import Controller from "@/components/edit/Controller.vue";
 
@@ -7,7 +7,7 @@ function mountController(
   modelValue = { hostname: "c0", controllerType: "RemoteController" },
 ) {
   return mountWithVuetify(Controller, {
-    props: { modelValue },
+    props: { modelValue: reactive(modelValue) },
   });
 }
 
