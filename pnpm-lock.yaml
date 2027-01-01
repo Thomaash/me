@@ -219,8 +219,8 @@ importers:
         specifier: 8.0.8
         version: 8.0.8(uuid@14.0.3)(vis-util@6.1.0(@egjs/hammerjs@2.0.17)(component-emitter@2.0.0))
       vis-network:
-        specifier: 10.3.18
-        version: 10.3.18(@egjs/hammerjs@2.0.17)(component-emitter@2.0.0)(keycharm@0.4.0)(uuid@14.0.3)(vis-data@8.0.8(uuid@14.0.3)(vis-util@6.1.0(@egjs/hammerjs@2.0.17)(component-emitter@2.0.0)))(vis-util@6.1.0(@egjs/hammerjs@2.0.17)(component-emitter@2.0.0))
+        specifier: 10.3.19
+        version: 10.3.19(@egjs/hammerjs@2.0.17)(component-emitter@2.0.0)(keycharm@0.4.0)(uuid@14.0.3)(vis-data@8.0.8(uuid@14.0.3)(vis-util@6.1.0(@egjs/hammerjs@2.0.17)(component-emitter@2.0.0)))(vis-util@6.1.0(@egjs/hammerjs@2.0.17)(component-emitter@2.0.0))
       vis-util:
         specifier: 6.1.0
         version: 6.1.0(@egjs/hammerjs@2.0.17)(component-emitter@2.0.0)
@@ -2829,8 +2829,8 @@ packages:
       uuid: ^3.4.0 || ^7.0.0 || ^8.0.0 || ^9.0.0 || ^10.0.0 || ^11.0.0 || ^13.0.0 || ^14.0.0
       vis-util: '>=6.0.0'
 
-  vis-network@10.3.18:
-    resolution: {integrity: sha512-1SN6k93Ak2nCcytteEmUUFDJwKO3TZcQwaeJJF6hNhWg4AWga3gWe2B/txvb1hJhOsyJeTCJ4iBzKdefnARzew==}
+  vis-network@10.3.19:
+    resolution: {integrity: sha512-nIPtZIbCTzBa6W5VxttqEL4rTUT2NMPdtfTxwm2nTPjXZDV1ilb8gfgOXr/25jUPxI+w47iYg1MpVROBdHcj9Q==}
     peerDependencies:
       '@egjs/hammerjs': ^2.0.0
       component-emitter: ^1.3.0 || ^2.0.0
@@ -5428,7 +5428,7 @@ snapshots:
       uuid: 14.0.3
       vis-util: 6.1.0(@egjs/hammerjs@2.0.17)(component-emitter@2.0.0)
 
-  vis-network@10.3.18(@egjs/hammerjs@2.0.17)(component-emitter@2.0.0)(keycharm@0.4.0)(uuid@14.0.3)(vis-data@8.0.8(uuid@14.0.3)(vis-util@6.1.0(@egjs/hammerjs@2.0.17)(component-emitter@2.0.0)))(vis-util@6.1.0(@egjs/hammerjs@2.0.17)(component-emitter@2.0.0)):
+  vis-network@10.3.19(@egjs/hammerjs@2.0.17)(component-emitter@2.0.0)(keycharm@0.4.0)(uuid@14.0.3)(vis-data@8.0.8(uuid@14.0.3)(vis-util@6.1.0(@egjs/hammerjs@2.0.17)(component-emitter@2.0.0)))(vis-util@6.1.0(@egjs/hammerjs@2.0.17)(component-emitter@2.0.0)):
     dependencies:
       '@egjs/hammerjs': 2.0.17
       component-emitter: 2.0.0
